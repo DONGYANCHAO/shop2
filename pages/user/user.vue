@@ -1,10 +1,15 @@
 <template>
-    <view :class="theme_view">
+    <view class="user-page-dark" :class="theme_view">
+        <!-- 3D 悬浮球背景 -->
+        <view class="sphere-background">
+            <floating-sphere ref="sphere"></floating-sphere>
+        </view>
+        
         <!-- 顶部内容 -->
         <view class="top-content">
             <!-- 内容 -->
             <view class="content">
-                <view class="user-top bg-white">
+                <view class="user-top user-top-transparent">
                     <view class="head-base pr flex-row jc-sb align-c">
                         <!-- 左侧头像 -->
                         <view class="head-left">
@@ -172,6 +177,7 @@
     import componentBadge from '@/components/badge/badge';
     import componentCopyright from '@/components/copyright/copyright';
     import componentOnlineService from '@/components/online-service/online-service';
+    import floatingSphere from '@/components/floating-sphere/floating-sphere';
 
     var common_static_url = app.globalData.get_static_url('common');
     var static_url = app.globalData.get_static_url('user');
@@ -212,7 +218,8 @@
             componentQuickNav,
             componentBadge,
             componentCopyright,
-            componentOnlineService
+            componentOnlineService,
+            floatingSphere
         },
 
         onLoad(params) {

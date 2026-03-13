@@ -1,4 +1,100 @@
 /**
+ * 深色背景页面
+ */
+/* #ifdef H5 */
+page {
+    background: linear-gradient(180deg, #0d1b2a 0%, #1b263b 50%, #0d1b2a 100%) !important;
+}
+/* #endif */
+
+/* #ifdef MP-WEIXIN || MP-BAIDU || MP-QQ || MP-KUAISHOU || MP-ALIPAY */
+page {
+    background: #0d1b2a !important;
+}
+/* #endif */
+
+.user-page-dark {
+    background: linear-gradient(180deg, #0d1b2a 0%, #1b263b 50%, #0d1b2a 100%) !important;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* 3D 悬浮球背景容器 */
+.sphere-background {
+    position: absolute;
+    top: 150rpx;
+    left: 0;
+    right: 0;
+    height: 400rpx;
+    pointer-events: none;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: transparent;
+}
+
+/* 确保内容在球体之上 */
+.top-content {
+    position: relative;
+    z-index: 10;
+    background: transparent !important;
+}
+
+.user-bottom {
+    position: relative;
+    z-index: 10;
+}
+
+/* 移除白色背景 */
+.user-page-dark .user-top {
+    background: transparent !important;
+}
+
+.user-top-transparent {
+    background: transparent !important;
+}
+
+/* 深色模式下文字颜色调整 */
+.user-page-dark .user-top .va-m.fw-b {
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.user-page-dark .head-right {
+    color: #ffffff !important;
+}
+
+.user-page-dark .head-id {
+    background: linear-gradient(90deg, rgba(255,227,220,0.9) 0%, rgba(255,159,103,0.9) 100%) !important;
+}
+
+/* 深色模式下卡片背景 */
+.user-page-dark .nav-list,
+.user-page-dark .service-nav {
+    background: rgba(255, 255, 255, 0.08) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-page-dark .nav-list .item-name,
+.user-page-dark .service-nav .item-name {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.user-page-dark .nav-list .item-desc {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.user-page-dark .user-bottom {
+    background: transparent !important;
+}
+
+.user-page-dark .box-shadow {
+    box-shadow: none !important;
+}
+
+/**
  * 顶部内容
  */
 .top-content {

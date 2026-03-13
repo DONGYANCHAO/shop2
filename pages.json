@@ -83,7 +83,10 @@
                 "titlePenetrate": "YES",
                 // #endif
                 "enablePullDownRefresh": true,
-                "navigationBarTitleText": ""
+                "navigationBarTitleText": "",
+                "usingComponents": {
+                    "floating-sphere": "../../components/floating-sphere/floating-sphere"
+                }
             }
         }
     ],
