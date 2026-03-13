@@ -2,6 +2,7 @@
  * 顶部内容
  */
 .top-content {
+    background: linear-gradient(180deg, #0a1628 0%, #1a2a4a 50%, #0d1929 100%);
     background-repeat: no-repeat;
     background-size: 100% auto;
     width: 100%;
